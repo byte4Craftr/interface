@@ -6,5 +6,6 @@ export const Wrapper = styled.div`
   width: 100%;
   align-items: center;
   max-width: 420px;
+  min-width: 420px;
   padding: 10px;
 `
