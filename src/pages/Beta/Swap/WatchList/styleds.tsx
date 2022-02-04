@@ -11,9 +11,9 @@ export const WatchListRoot = styled(Box)`
   flex-direction: column;
 `
 
-export const GridContainer = styled(Box)`
+export const GridContainer = styled(Box)<{ isLimitOrders?: boolean }>`
   display: grid;
-  grid-template-columns: minmax(auto, 50%) 50%;
+  grid-template-columns: ${({ isLimitOrders }) => (isLimitOrders ? `100%` : `minmax(auto, 50%) 50%`)};
   grid-gap: 8px;
   padding: 10px 0px;
   flex: 1;
@@ -32,7 +32,7 @@ export const CoinList = styled(Box)`
 `
 
 // WatchList Row Styles
-export const RowWrapper = styled(Box) <{ isSelected: boolean }>`
+export const RowWrapper = styled(Box)<{ isSelected: boolean }>`
   padding: 0px 10px;
   display: grid;
   grid-template-columns: 100px minmax(auto, 1fr) max-content;
@@ -49,13 +49,13 @@ export const RowWrapper = styled(Box) <{ isSelected: boolean }>`
   }
 `
 export const DeleteButton = styled.button`
-  background-image: linear-gradient(to right, rgba(255,0,0,0), ${({ theme }) => theme.bg6});
+  background-image: linear-gradient(to right, rgba(255, 0, 0, 0), ${({ theme }) => theme.bg6});
   background-color: transparent;
   border: 0px;
   color: ${({ theme }) => theme.text1};
   cursor: pointer;
   display: block;
-  height: 64px; 
+  height: 64px;
   width: 100%;
   position: absolute;
 `
