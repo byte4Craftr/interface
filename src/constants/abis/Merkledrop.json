@@ -79,8 +79,7 @@
       "name": "claim",
       "inputs": [
         { "type": "uint96", "name": "amount", "internalType": "uint96" },
-        { "type": "bytes32[]", "name": "merkleProof", "internalType": "bytes32[]" },
-        { "type": "bytes", "name": "signature", "internalType": "bytes" }
+        { "type": "bytes32[]", "name": "merkleProof", "internalType": "bytes32[]" }
       ]
     },
     {
@@ -91,8 +90,7 @@
       "inputs": [
         { "type": "address", "name": "to", "internalType": "address" },
         { "type": "uint96", "name": "amount", "internalType": "uint96" },
-        { "type": "bytes32[]", "name": "merkleProof", "internalType": "bytes32[]" },
-        { "type": "bytes", "name": "signature", "internalType": "bytes" }
+        { "type": "bytes32[]", "name": "merkleProof", "internalType": "bytes32[]" }
       ]
     },
     {
